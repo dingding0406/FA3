@@ -1,0 +1,42 @@
+
+        #wrap{
+            position: absolute;
+            width: 100%;
+            text-align: center;
+        }
+      
+        h3{
+            margin:0px;
+        }
+        h5{
+            margin-top:0px;
+        }
+        #songlink{
+            position:fixed;
+            overflow: auto;
+            bottom:0;
+            left:45px;
+            height:45px;
+            width:240px;
+            border: 3px solid;
+            margin: 0px;
+            padding: 0px;
+            float:left;
+            clear: left;
+            text-align:justify;
+        }
+        #img2{
+            overflow: auto;
+            float:left;
+            clear:left;
+            padding:0px;
+        }
+        h6{
+            margin-left: 50px;
+            margin-bottom:0px;
+            margin-top:0px;
+            padding:0px;
+        }
+        p{
+            font-size:20px;
+        }
